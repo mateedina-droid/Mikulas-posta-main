@@ -18,3 +18,22 @@
     font-size: 14px;
     margin-right: 10px;
 }
+.lev{
+    height: 250px;
+    width: 240px;
+    margin-left: -15px;
+}
+h4{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    padding-top: 20px;
+}
+.btnn{
+    color: white;
+    text-decoration: underline;
+    background-color: rgb(33, 83, 41);
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 20px;
+}
